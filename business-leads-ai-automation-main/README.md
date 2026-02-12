@@ -4,8 +4,7 @@
 
 Generate business leads from Google Maps, create personalized marketing content using OpenAI, and manage everything through a modern web interface.
 
-[![GitHub stars](https://img.shields.io/github/stars/asiifdev/business-leads-ai-automation?style=social)](https://github.com/asiifdev/business-leads-ai-automation/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/asiifdev/business-leads-ai-automation?style=social)](https://github.com/asiifdev/business-leads-ai-automation/fork)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
@@ -74,7 +73,7 @@ node index.js -q "Restaurant Jakarta" -l 20 -m "Increase your restaurant sales w
 
 ### Input:
 ```bash
-node index.js -q "Coffee Shop Jakarta" -l 5 -m "Boost your coffee shop with online ordering system"
+node index.js -q "Coffee Shop Nairobi" -l 5 -m "Boost your coffee shop with online ordering system"
 ```
 
 ### Generated Files:
@@ -82,33 +81,6 @@ node index.js -q "Coffee Shop Jakarta" -l 5 -m "Boost your coffee shop with onli
 **📄 leads_[timestamp].csv**
 ```csv
 ID,Name,Address,Phone,Website,Rating
-1,"Kopi Tuku","Jl. Kemang Raya No.1","+6281234567890","kopituku.com","4.5"
-2,"Filosofi Kopi","Jl. Senopati No.5","+6281234567891","filosofikopi.com","4.3"
-```
-
-**📧 email_template.txt**
-```
-Subject: Tingkatkan Penjualan Coffee Shop dengan Sistem Online
-
-Halo Tim Kopi Tuku,
-
-Saya melihat coffee shop Anda di Kemang dengan rating 4.5 stars - impressive!
-
-Apakah Anda tertarik meningkatkan penjualan dengan sistem online ordering yang terbukti efektif untuk coffee shop?
-
-[Your personalized message continues...]
-```
-
-**📱 whatsapp_template.txt**
-```
-Halo Kopi Tuku! ☕
-
-Lihat coffee shop Anda di Kemang rating 4.5⭐ - keren!
-
-Mau boost penjualan pakai sistem online ordering? 📱
-
-[Continues with personalized content...]
-```
 
 ---
 
@@ -226,10 +198,6 @@ DB_PATH=./data/leads.db       # SQLite database path
 - **Open source** - modify as needed
 - **No monthly subscriptions**
 
-### 🎯 Indonesian Market Focus
-- **Local business understanding** in AI prompts
-- **WhatsApp marketing** integration (popular in Indonesia)
-- **Indonesian language** optimization
 
 ### 🛠️ Developer Friendly
 - **Full source code access**
@@ -274,7 +242,7 @@ npm test
 - **No spam** - use for legitimate business outreach only
 - **MIT License** - free for commercial use
 
-Please read our [DISCLAIMER.md](DISCLAIMER.md) for full legal information.
+Please read our [DISCLAIMER.md](DISCLAIMER.mid) for full legal information.
 
 ---
 
